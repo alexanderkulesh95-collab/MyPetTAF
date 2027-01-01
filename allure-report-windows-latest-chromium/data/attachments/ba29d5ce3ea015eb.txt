@@ -1,0 +1,8 @@
+[2027-01-01 09:16:21] INFO: ========== TEST STARTED: Login Test ==========
+[2027-01-01 09:16:21] INFO: STEP: Navigating to: https://www.saucedemo.com
+[2027-01-01 09:16:24] INFO: Test Case: TC-001 - Successful login
+[2027-01-01 09:16:24] INFO: STEP: Filling element [data-test="username"] with: standard_user
+[2027-01-01 09:16:24] INFO: STEP: Filling element [data-test="password"] with: secret_sauce
+[2027-01-01 09:16:24] INFO: STEP: Clicking element: [data-test="login-button"]
+[2027-01-01 09:16:24] INFO: ✓ ASSERTION PASSED: User successfully logged in
+[2027-01-01 09:16:24] INFO: ========== TEST ENDED: Login Test - Completed ==========
